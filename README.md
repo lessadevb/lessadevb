@@ -45,7 +45,7 @@ Plataforma SaaS B2B para agências de turismo
 
 ### 🚀 Projetos em destaque
 
-**[📊 Customer Success Dashboard](https://github.com/lessadevb/customer-success-analytics)**<br/>
+**[📊 Customer Success Dashboard](https://github.com/lessadevb/customer-success-analytics)** · [▶️ Ver demo ao vivo](https://customer-success-analyticsgit-chdsuuu5dh3saywmrqq6gv.streamlit.app/)<br/>
 Dashboard interativa da saúde de uma carteira de 100 clientes SaaS B2B (dados simulados): MRR, NRR, churn, NPS, CSAT, SLA e Time to Value. Inclui um Health Score de 0 a 100 que gera uma lista priorizada de contas em risco, cada uma com a próxima ação recomendada.<br/>
 `Python` `pandas` `Streamlit` `Plotly`
 
